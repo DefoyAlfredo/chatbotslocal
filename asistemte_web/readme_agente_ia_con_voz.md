@@ -1,6 +1,6 @@
 # 🎤 Agente IA con Voz (Ollama + LangChain + Streamlit)
 
-Este proyecto es una aplicación web interactiva desarrollada con **Streamlit** que funciona como un asistente virtual controlado por voz. Utiliza **Ollama** para ejecutar un modelo de lenguaje local (`mistral:7b`), **LangChain** para la gestión del prompt y el historial de conversación, y librerías de reconocimiento y síntesis de voz para una experiencia manos libres.
+Este proyecto es una aplicación web interactiva desarrollada con **Strepamlit** que funciona como un asistente virtual controlado por voz. Utiliza **Ollama** para ejecutar un modelo de lenguaje local (`mistral:7b`), **LangChain** para la gestión del prompt y el historial de conversación, y librerías de reconocimiento y síntesis de voz para una experiencia manos libres.
 
 ## ✨ Características principales
 
@@ -75,3 +75,7 @@ Podés personalizar fácilmente el comportamiento editando las variables al inic
 * **Error con `PyAudio` al instalar en Windows:** Si `pip install pyaudio` falla, asegurate de tener una versión compatible de Python o instalalo usando un binario precompilado. En Linux, instalá primero `sudo apt-get install portaudio19-dev python3-pyaudio`.
 * **El reconocimiento de voz no responde:** Verificá tu conexión a internet, ya que `recognize_google` utiliza el servicio en la nube de Google para convertir el audio en texto.
 * **Ollama no responde:** Asegurate de que el servidor local de Ollama esté activo (`ollama serve`) y que el modelo `mistral:7b` esté descargado correctamente (`ollama list`).
+
+
+
+![alt text](image.png)
