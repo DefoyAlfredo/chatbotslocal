@@ -79,3 +79,7 @@ Podés personalizar fácilmente el comportamiento editando las variables al inic
 
 
 ![alt text](image.png)
+
+https://github.com/user-attachments/assets/7d422dbf-07fb-472b-8959-525949db7d07
+<img width="1919" height="889" alt="image-1" src="https://github.com/user-attachments/assets/c4b97871-0912-4daf-8a47-ccbba37beaeb" />
+
