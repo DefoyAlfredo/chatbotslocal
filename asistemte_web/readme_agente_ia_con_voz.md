@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/3c6eccc8-5edf-4c50-8ce4-0c91ec2e706f
+
 # 🎤 Agente IA con Voz (Ollama + LangChain + Streamlit)
 
 Este proyecto es una aplicación web interactiva desarrollada con **Strepamlit** que funciona como un asistente virtual controlado por voz. Utiliza **Ollama** para ejecutar un modelo de lenguaje local (`mistral:7b`), **LangChain** para la gestión del prompt y el historial de conversación, y librerías de reconocimiento y síntesis de voz para una experiencia manos libres.
